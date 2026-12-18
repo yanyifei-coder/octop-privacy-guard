@@ -1,0 +1,8 @@
+id: privacy-guard
+version: 0.1.0
+name: Privacy Guard
+description: AstrLink-inspired local privacy protection hook — detects secrets & PII before upstream LLM calls, applies redact/block/warn policies, and restores placeholders in streaming responses and tool calls.
+icon: "🛡️"
+kind: hook
+entry: main.py
+group: tools
